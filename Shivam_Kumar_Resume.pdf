@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.27 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 1200 >>
+stream
+BT
+/F1 22 Tf
+50 780 Td
+(SHIVAM KUMAR) Tj
+/F2 12 Tf
+0 -20 Td
+(Full-Stack Developer | AI Enthusiast | CSE Student) Tj
+0 -15 Td
+(Email: cseshivam41@gmail.com | Phone: +91 9142841324 | Github: github.com/Shivamcse41 | LinkedIn: linkedin.com/in/shivamcse41/) Tj
+0 -25 Td
+(------------------------------------------------------------------------------------------------------------------------) Tj
+0 -25 Td
+/F1 14 Tf
+(EDUCATION) Tj
+/F2 11 Tf
+0 -18 Td
+(Government Polytechnic Aurangabad) Tj
+0 -14 Td
+(Diploma in Computer Science & Engineering) Tj
+0 -25 Td
+/F1 14 Tf
+(SKILLS) Tj
+/F2 11 Tf
+0 -18 Td
+(Frontend: HTML5, CSS3, JavaScript, Tailwind CSS, Streamlit) Tj
+0 -15 Td
+(Backend: PHP, Laravel, Python, FastAPI) Tj
+0 -15 Td
+(Databases: MySQL) Tj
+0 -15 Td
+(AI & Machine Learning: RAG Pipelines, FAISS Vector Database, Hugging Face, Groq APIs, Prompt Eng.) Tj
+0 -15 Td
+(Tools: Git, GitHub, VS Code, Postman, REST APIs, WhatsApp Business API) Tj
+0 -25 Td
+/F1 14 Tf
+(PROJECTS) Tj
+/F2 11 Tf
+0 -18 Td
+(CAMPCONNECT - AI-powered WhatsApp Chatbot Platform) Tj
+0 -14 Td
+(- Built with FastAPI, FAISS, Groq API, Hugging Face, and WhatsApp Business API) Tj
+0 -14 Td
+(- Link: github.com/Shivamcse41/Camp-connect.git) Tj
+0 -20 Td
+(E commerce website) Tj
+0 -14 Td
+(- Developed using Laravel, PHP, MySQL, and Tailwind CSS) Tj
+0 -14 Td
+(- Link: github.com/Shivamcse41/E-commerce.git) Tj
+0 -25 Td
+(EXPERIENCE & TRAINING) Tj
+/F2 11 Tf
+0 -18 Td
+(Cisco Virtual Internship - Networking & Cybersecurity fundamentals) Tj
+0 -15 Td
+(Skill Up Training - Conducted by ICJ, Centum Foundation, Infosys) Tj
+0 -25 Td
+(SERVICES OFFERED) Tj
+/F2 11 Tf
+0 -18 Td
+(- Website Development (Business, Portfolio, Landing Pages, Educational)) Tj
+0 -15 Td
+(- AI Solutions (AI Chatbots, RAG Applications, Automation, API Integrations)) Tj
+0 -15 Td
+(- Backend Development (Laravel, FastAPI, Database Design, API Development)) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000256 00000 n 
+0000000322 00000 n 
+0000000383 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1630
+%%EOF
