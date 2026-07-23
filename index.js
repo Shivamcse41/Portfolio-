@@ -181,26 +181,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     revealElements.forEach(el => revealObserver.observe(el));
 
-    // Progress bar loader
-    const skillsSection = document.getElementById('skills');
-    const progressBars = document.querySelectorAll('.progress-bar');
-    let skillsAnimated = false;
-
-    const skillObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting && !skillsAnimated) {
-                progressBars.forEach(bar => {
-                    const targetWidth = bar.getAttribute('data-width');
-                    bar.style.width = targetWidth;
-                });
-                skillsAnimated = true; // Trigger once
-            }
-        });
-    }, observerOptions);
-
-    if (skillsSection) {
-        skillObserver.observe(skillsSection);
-    }
 
     /* --------------------------------------------------------------------------
        7. Navigation Active Tracking on Scroll
